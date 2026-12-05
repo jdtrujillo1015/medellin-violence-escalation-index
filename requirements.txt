@@ -1,0 +1,11 @@
+pandas
+numpy
+geopandas
+shapely
+h3>=4
+scikit-learn
+scipy
+matplotlib
+torch
+transformers
+openpyxl
